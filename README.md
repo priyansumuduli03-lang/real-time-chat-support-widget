@@ -196,7 +196,7 @@ Production environment variables are configured separately on the hosting platfo
 B.Tech Computer Science Graduate
 
 - GitHub: https://github.com/priyansumuduli03-lang
-- LinkedIn: https://www.linkedin.com/in/priyansu-muduli-b68a47248
+- LinkedIn: https://www.linkedin.com/in/priyansu-muduli-abc55
 
 ---
 
